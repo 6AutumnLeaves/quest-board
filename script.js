@@ -71,5 +71,5 @@ form.addEventListener("submit", function(event) {
         questCard.remove();
     })
 
-    //form.reset();
+    form.reset();
 })
