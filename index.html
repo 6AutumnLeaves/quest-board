@@ -5,34 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quest Board</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
     <script src="script.js" defer></script>
 </head>
 <body>
     <header id="head">        
-        <h1 id="title">Quest Board</h2>
-        <h3>Active Quests: <span id="active-quest-count">0</span></h3>
-        
+        <h1 id="title">Quest Board</h1>
     </header>
-    
+    <h3>Active Quests: <span id="active-quest-count">0</span></h3>
     <form id="quest-form">
         <div id="quest-name-div">
             <label for="quest-name">Quest Name:</label>
             <input type="text" id="quest-name" name="quest-name" placeholder="Enter Quest Name" required>
         </div>
         <div id="quest-description-div">
-            <label for="description">Description:</label>
-            <textarea name="description" id="description" placeholder="Enter a description" required></textarea>
+            <label for="quest-description">Description:</label>
+            <textarea name="description" id="quest-description" placeholder="Enter a description" required></textarea>
+        </div>
         <fieldset id="quest-difficulty">
             <legend>Select Quest Difficulty:</legend>
             
             <label for="quest-difficulty-easy">Easy</label>
-            <input type="radio" id="quest-difficulty-easy" name="quest-difficulty" value="easy">
+            <input type="radio" id="quest-difficulty-easy" name="quest-difficulty" value="easy" required>
             
             <label for="quest-difficulty-medium">Medium</label>
             <input type="radio" id="quest-difficulty-medium" name="quest-difficulty" value="medium">
             
             <label for="quest-difficulty-hard">Hard</label>
-            <input type="radio" id="quest-difficulty-hard" name="quest-difficulty" value="hard"required>
+            <input type="radio" id="quest-difficulty-hard" name="quest-difficulty" value="hard">
 
         </fieldset>
         <button type="submit" id="submit-quest">Submit Quest!</button>

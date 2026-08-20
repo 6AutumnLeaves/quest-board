@@ -38,15 +38,24 @@ body {
     align-items: center;
     border: 1px solid black;
     padding:5px;
-    max-width: 300px;
+    margin:5px;
+    width: 300px;
+    max-width: 100%;
 }
 
 #quest-list {
     display: flex;
     gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .quest-card.completed {
     color: grey;
-    background-color: greenyellow;
+    background-color: goldenrod;
+}
+
+.quest-description {
+    max-width: 100%;
+    overflow-wrap: break-word;
 }

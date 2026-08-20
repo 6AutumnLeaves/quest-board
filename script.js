@@ -1,9 +1,7 @@
 let activeQuests = 0;
 
-let quests = [];
 
 const form = document.querySelector("#quest-form");
-const body = document.querySelector("body")
 const questList = document.querySelector("#quest-list");
 const activeQuestCount = document.querySelector("#active-quest-count")
 form.addEventListener("submit", function(event) {
@@ -33,6 +31,7 @@ form.addEventListener("submit", function(event) {
     questTitle.textContent = questName.value;
     questDescriptionForCard.textContent = questDescription.value;
     questDiffForCard.textContent = questDifficulty.value;
+    questDescriptionForCard.classList.add("quest-description")
 
     const questButtons = document.createElement("div");
     questButtons.classList.add("quest-buttons");
@@ -72,7 +71,5 @@ form.addEventListener("submit", function(event) {
         questCard.remove();
     })
 
-    questTitle.textContent = ""
-    questDescriptionForCard.textContent = ""
-    questDiffForCard.textContent = ""
+    //form.reset();
 })
